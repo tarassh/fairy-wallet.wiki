@@ -14,7 +14,7 @@ Verify you have:
 
 ## Install the Fairy Wallet application
 
-1. Launch the _Ledger Live_ and navigate to Manager tab.
+1. Launch the _Ledger Live_ and navigate to _Manager_ tab.
 2. Connect and unlock your device using your PIN code.
 3. Find _EOS_ in the list on the _APPLICATIONS_ tab.
 4. Click on the green arrow button.
@@ -24,3 +24,20 @@ Verify you have:
 If the device displays Unable to install application check the solutions in this [article](https://support.ledgerwallet.com/hc/en-us/articles/115005171425-Unable-to-install-application).
 
 TODO: add screen shot.
+
+## Create an EOS Ledger Account
+
+EOS unlike other blockchains has accounts. So, in order to perform any operations you need to have one. To create the account you need to retrieve Public Key from the Ledger device. To do that, please go though following steps:
+
+1. Connect and unlock your device with your PIN code.
+2. Open the Fairy Wallet app.
+3. Connect to EOS network entering one of the listed [endpoints]().
+4. Click on copy icon to the left from Public Key. The key appeared on the screen should be identical to key displayed on the device.
+5. Press hardware button on your device above check icon if public key is Identical.
+6. Press Copy to Clipboard button.
+
+After you can paste your public key to any account creation service provided by community.
+Here is a list of available services:
+1. https://www.zeos.co
+2. https://eos-account-creator.com
+
