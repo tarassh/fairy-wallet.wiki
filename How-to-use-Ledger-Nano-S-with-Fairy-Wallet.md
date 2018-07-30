@@ -41,12 +41,13 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 7. Press _Copy to clipboard_ button.
 ![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey3.png)
 
-After you can paste your public key to any account creation service provided by the community.
+8. After you can paste your public key to any account creation service provided by the community.
 
 **NOTE**: It is recommended to have more than 4KB of RAM on your account.
 
 Here is the list of currently available services:
-1. https://www.zeos.co
-2. https://eos-account-creator.com
+* https://www.zeos.co
+* https://eos-account-creator.com
 
-After successful account creation, please press _Retry_ button.
+9. After successful account creation, please press _Retry_ button.
+10. Select your account. ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ChooseAccount.png)
