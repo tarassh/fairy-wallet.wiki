@@ -37,7 +37,7 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 6. Press Copy to Clipboard button.
 
 After you can paste your public key to any account creation service provided by community.
-Here is a list of available services:
+Here is the list of available services:
 1. https://www.zeos.co
 2. https://eos-account-creator.com
 
