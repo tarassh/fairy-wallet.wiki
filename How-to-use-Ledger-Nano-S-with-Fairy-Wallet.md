@@ -32,11 +32,18 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 1. Connect and unlock your device with your PIN code.
 2. Open the Fairy Wallet app.
 3. Connect to EOS network entering one of the listed [endpoints](https://github.com/tarassh/fairy-wallet#connect-to-mainnet).
-4. Click on copy icon to the left from Public Key. The key appeared on the screen should be identical to key displayed on the device.
-5. Press hardware button on your device above check icon if public key is Identical.
-6. Press Copy to Clipboard button.
+![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Connect.png)
+4. Click on copy icon to the left from Public Key. 
+![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey1.png)
+5. The key appeared on the screen should be identical to key displayed on the device.
+![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey2.png)
+6. Press hardware button on your device if public keys are identical. _Copy to clipboard_ button will appear.
+7. Press _Copy to clipboard_ button.
+![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey3.png)
 
-After you can paste your public key to any account creation service provided by community.
+After you can paste your public key to any account creation service provided by the community.
 Here is the list of available services:
 1. https://www.zeos.co
 2. https://eos-account-creator.com
+
+After successfully created account, please press _Retry_ button
