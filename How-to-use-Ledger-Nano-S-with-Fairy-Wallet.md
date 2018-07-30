@@ -27,19 +27,27 @@ TODO: add screen shot.
 
 ## Create an EOS Ledger Account
 
-EOS unlike other blockchains has accounts. So, in order to perform any operations you need to have one. To create the account you need to retrieve Public Key from the Ledger device. To do that, please go though following steps:
+EOS unlike other blockchains has accounts. So, in order to perform any operations you need to have one. To create the account you need to retrieve _Public Key_ from the _Ledger_ device. To do that, please go though following steps:
 
 1. Connect and unlock your device with your PIN code.
-2. Open the Fairy Wallet app.
+2. Open the _Fairy Wallet_ app.
 3. Connect to EOS network entering one of the listed [endpoints](https://github.com/tarassh/fairy-wallet#connect-to-mainnet).
-![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Connect.png)
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Connect.png)
+
 4. Click on copy icon to the left from Public Key. 
-![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey1.png)
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey1.png)
+
 5. The key appeared on the screen should be identical to key displayed on the device.
-![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey2.png)
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey2.png)
+
 6. Press right hardware button on your device if public keys are identical. _Copy to clipboard_ button will appear.
+
 7. Press _Copy to clipboard_ button.
-![fairy-wallet screenshot](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey3.png)
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey3.png)
 
 8. After you can paste your public key to any account creation service provided by the community.
 
@@ -50,14 +58,39 @@ Here is the list of currently available services:
 * https://eos-account-creator.com
 
 9. After successful account creation, please press _Retry_ button.
-10. Select your account. ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ChooseAccount.png)
+
+10. Select your account. 
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ChooseAccount.png)
 
 ## Send funds from a EOS Ledger account
 
 1. Navigate to _Send_ tab.
+
 2. Enter the _Recipient_ EOS account you want to send funds to as well the _Amount_ (_Memo_ field is optional) and press _Confirm_.
+
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/SendFunds.png)
+
 3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
+
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmTx.png)
+
 4. Press right hardware button on your device to sign the transaction. 
+
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/TxSuccessfull.png)
+
+## Stake funds
+
+1. Navigate to _Staking_ tab.
+
+2. Enter new staked value and press _Confirm_.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Stake.png)
+
+3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmStake.png)
+
+4. Press right hardware button on your device to sign the transaction.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/StakeSuccessfull.png)
