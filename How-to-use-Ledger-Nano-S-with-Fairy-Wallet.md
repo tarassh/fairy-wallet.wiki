@@ -54,6 +54,7 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 **NOTE**: It is recommended to have more than 4KB of RAM on your account.
 
 Here is the list of currently available services:
+* https://eostoolkit.io/account/create
 * https://www.zeos.co
 * https://eos-account-creator.com
 
