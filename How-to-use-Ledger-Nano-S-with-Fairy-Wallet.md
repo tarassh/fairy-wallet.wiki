@@ -82,7 +82,7 @@ Here is the list of currently available services:
 
 ## Stake funds
 
-1. Navigate to _Staking_ tab.
+1. Navigate to _System_ tab.
 
 2. Enter new staked value and press _Confirm_.
 
@@ -95,3 +95,29 @@ Here is the list of currently available services:
 4. Press right hardware button on your device to sign the transaction.
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/StakeSuccessfull.png)
+
+## Buy RAM
+
+1. Navigate to _System_ tab.
+
+2. Enter new amount of tokens that you want exchange to RAM and press _Confirm_.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/BuyRam.png)
+
+3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmBuyRam.png)
+
+4. Press right hardware button on your device to sign the transaction.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/BuyRamSuccessfull.png)
+
+## Vote
+
+1. Navigate to _Vote_ tab.
+
+2. Select Block Producers whom you want to vote for and press _Vote_. You can vote up to 30 Block Producers.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Vote.png)
+
+3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmVote.png)
+
+4. Press right hardware button on your device to sign the transaction.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/VoteSuccessfull.png)
