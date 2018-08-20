@@ -127,11 +127,12 @@ You can buy RAM for other accounts as well.
 
 1. Navigate to _Vote_ tab.
 
-2. Select Block Producers whom you want to vote for and press _Vote_. You can vote up to 30 Block Producers.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Vote.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/vote-select.png)
+
+2. Select Block Producers whom you want to vote for and press _VOTE_. You can vote up to 30 Block Producers.
 
 3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmVote.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/vote-verify.png)
 
 4. Press right hardware button on your device to sign the transaction.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/VoteSuccessfull.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/vote-success.png)
