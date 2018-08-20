@@ -93,7 +93,7 @@ Here is the list of other available services:
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/stake-fill-form.png)
 
-Stake tab is divided on three parts: fill form, list of accounts whom resources are delegated to, and visual representation for delegated stakes colored per account.
+_STAKE_ tab is divided on three parts: fill form, list of accounts whom resources are delegated to, and visual representation for delegated stakes colored per account.
 
 2. Specify the stake recipient, new staked values for NET and CPU and press _Confirm_.
 
@@ -105,18 +105,23 @@ Stake tab is divided on three parts: fill form, list of accounts whom resources 
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/stake-success.png)
 
-## Buy RAM
+## RAM Management
 
-1. Navigate to _System_ tab.
+1. Navigate to _RAM_ tab.
 
-2. Enter new amount of tokens that you want exchange to RAM and press _Confirm_.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/BuyRam.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ram-management-fill-form.png)
+
+_RAM_ tab is divided on three parts: buy RAM form, sell RAM form and visual representation of RAM usage.
+
+You can buy RAM for your account or any other.
+
+2. Enter new amount of tokens that you want exchange to RAM, and press _Confirm_.
 
 3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmBuyRam.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ram-management-verify.png)
 
 4. Press right hardware button on your device to sign the transaction.
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/BuyRamSuccessfull.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ram-management-success.png)
 
 ## Vote
 
