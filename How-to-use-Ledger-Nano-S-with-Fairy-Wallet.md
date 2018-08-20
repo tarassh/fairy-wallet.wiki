@@ -73,19 +73,19 @@ Here is the list of other available services:
 
 ## Send funds from a EOS Ledger account
 
-1. Navigate to _Send_ tab.
+1. Navigate to _TRANSFER FUNDS_ tab.
 
 2. Enter the _Recipient_ EOS account you want to send funds to as well the _Amount_ (_Memo_ field is optional) and press _Confirm_.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/SendFunds.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/transfer-funds-fill-form.png)
 
 3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmTx.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/transfer-funds-verify.png)
 
 4. Press right hardware button on your device to sign the transaction. 
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/TxSuccessfull.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/transfer-funds-success.png)
 
 ## Stake funds
 
