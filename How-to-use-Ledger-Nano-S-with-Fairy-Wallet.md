@@ -113,7 +113,7 @@ _STAKE_ tab is divided on three parts: fill form, list of accounts whom resource
 
 _RAM_ tab is divided on three parts: buy RAM form, sell RAM form and visual representation of RAM usage.
 
-You can buy RAM for your account or any other.
+You can buy RAM for other accounts as well.
 
 2. Enter new amount of tokens that you want exchange to RAM, and press _Confirm_.
 
