@@ -89,19 +89,21 @@ Here is the list of other available services:
 
 ## Stake funds
 
-1. Navigate to _System_ tab.
+1. Navigate to _STAKE_ tab.
 
-2. Enter new staked value and press _Confirm_.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/stake-fill-form.png)
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Stake.png)
+Stake tab is divided on three parts: fill form, list of accounts whom resources are delegated to, and visual representation for delegated stakes colored per account.
+
+2. Specify the stake recipient, new staked values for NET and CPU and press _Confirm_.
 
 3. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ConfirmStake.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/stake-verify.png)
 
 4. Press right hardware button on your device to sign the transaction.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/StakeSuccessfull.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/stake-success.png)
 
 ## Buy RAM
 
