@@ -33,36 +33,43 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 2. Open the _Fairy Wallet_ app.
 3. Connect to EOS network entering one of the listed [endpoints](https://github.com/tarassh/fairy-wallet#connect-to-mainnet).
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/Connect.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-connect.png)
 
-4. Click on copy icon to the left from Public Key. 
+4. Create account window will appear. In order to create account you should get public key from the device. Click on key icon to get it. 
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey1.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-press-key.png)
 
-5. The key appeared on the screen should be identical to key displayed on the device.
+5. The _Get Public Key_ window will appear. You will have to go though public key verification process. To do this press _Verify_.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey2.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-pk-verify.png)
 
-6. Press right hardware button on your device if public keys are identical. _Copy to clipboard_ button will appear.
+6. Now you should match the key displayed on the device with the key displayed on the screen and press right button on the device to confirm.
 
-7. Press _Copy to clipboard_ button.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-pk-ledger.png)
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/CopyPublicKey3.png)
+7. _COPY TO CLIPBOARD_ button will appear. Press it to get to next step.
 
-8. After you can paste your public key to any account creation service provided by the community.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-pk-copy.png)
 
-**NOTE**: It is recommended to have more than 4KB of RAM on your account.
+8. This screen provide create account functionality directly from https://create-eos-account-for.me service developed by [Lecko(Taewoong La)](https://github.com/DiyLecko).
 
-Here is the list of currently available services:
+Go though payment process. Enter your account name you want to create. _Owner's Public Key_ and _Active's Public Key_ should be populated by your key, retrieved from previous steps. Choose payment method and so on.
+
+When account is created press _RETRY_ button at the bottom of the screen.
+
+**NOTE**: This screen is not necessary. You can use any other existing services to create an account. The main requirement is to use public key retrieved from the device.
+
+Here is the list of other available services:
 * https://eostoolkit.io/account/create
 * https://www.zeos.co
 * https://eos-account-creator.com
 
-9. After successful account creation, please press _Retry_ button.
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-for-me.png)
 
-10. Select your account. 
+9. Click on the account to enter into wallet.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/ChooseAccount.png)
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-login.png)
+
 
 ## Send funds from a EOS Ledger account
 
