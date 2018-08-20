@@ -53,6 +53,8 @@ EOS unlike other blockchains has accounts. So, in order to perform any operation
 
 8. This screen provide create account functionality directly from https://create-eos-account-for.me service developed by [Lecko(Taewoong La)](https://github.com/DiyLecko).
 
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-for-me.png)
+
 Go though payment process. Enter your account name you want to create. _Owner's Public Key_ and _Active's Public Key_ should be populated by your key, retrieved from previous steps. Choose payment method and so on.
 
 When account is created press _RETRY_ button at the bottom of the screen.
@@ -63,8 +65,6 @@ Here is the list of other available services:
 * https://eostoolkit.io/account/create
 * https://www.zeos.co
 * https://eos-account-creator.com
-
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/application/create-account-for-me.png)
 
 9. Click on the account to enter into wallet.
 
