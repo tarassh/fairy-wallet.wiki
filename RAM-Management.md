@@ -1,4 +1,5 @@
 Navigate to RAM tab.
+
 RAM tab consists of three parts: A Buy RAM form, Sell RAM form and visual representation of RAM usage.
 
 ## Buy RAM
