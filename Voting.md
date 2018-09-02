@@ -1,5 +1,3 @@
-## Voting
-
 1. Navigate to Vote tab.
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/vote/vote-form.png)
