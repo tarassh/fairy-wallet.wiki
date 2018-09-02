@@ -14,4 +14,4 @@
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/undelegate/undelegate-verify.gif)
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/undelegate/undelegate-success.png)
 
-**NOTE: The process of UNDELEGATION of resources takes 3 days. **
+**NOTE: The process of UNDELEGATION of resources takes 3 days.**
