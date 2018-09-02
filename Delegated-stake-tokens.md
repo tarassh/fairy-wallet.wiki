@@ -1,5 +1,3 @@
-## Delegated/stake tokens
-
 1. Navigate to _**DELEGATE**_ tab.
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/delegate/delegate-form.png)
