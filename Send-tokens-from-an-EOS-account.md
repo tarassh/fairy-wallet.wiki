@@ -1,5 +1,3 @@
-## Send tokens from an EOS account
-
 1. Navigate to **TRANSFER** tab.
 
 2. Enter EOS Recipient account you want to transfer to, and the _Amount_ (_Memo_ field is optional) and press **TRANSFER**.
