@@ -4,7 +4,7 @@
 
 _**DELEGATE**_ tab consists of three parts: a Stake Management,  Delegated Recipient accounts, and visual representation for delegated stakes (Each account will be assigned a color).
 
-1. Specify the stake recipient, re-new staked values for NET and CPU and press DELEGATE.
+1. Specify the stake recipient, re-new staked values for NET and CPU and press _**DELEGATE**_.
 2. Verify transaction information displayed on the screen with information displayed on the Ledger device.
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/delegate/delegate-verify.png)
