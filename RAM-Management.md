@@ -17,3 +17,21 @@ RAM tab consists of three parts: A Buy RAM form, Sell RAM form and visual repres
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/buyram/buyram-verify.gif)
 
+## Sell RAM
+
+1. Enter a new amount of tokens that you want to sell, and press **_SELL RAM_** button.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/sellram/sellram-form.png)
+
+2. Verify transaction information displayed on the screen with information displayed on the _Ledger_ device.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/sellram/sellram-verify.png)
+
+3. Press a right hardware button on your device to sign the transaction.
+
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/sellram/sellram-verify.gif)
+
+
+
+
+
