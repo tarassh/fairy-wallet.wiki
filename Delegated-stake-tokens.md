@@ -11,6 +11,4 @@ _**DELEGATE**_ tab consists of three parts: a Stake Management,  Delegated Recip
 
 3. Press a right hardware button on your device to sign the transaction.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/delegate/delegate-verify.gif)
-
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/delegate/delegate-success.png)
