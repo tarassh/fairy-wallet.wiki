@@ -13,6 +13,7 @@
 * **[**RAM management**](https://github.com/tarassh/fairy-wallet/wiki/RAM-Management)**
 * **[**Airdrops**](https://github.com/tarassh/fairy-wallet/wiki/Airdrops)**
 * **[**Voting**](https://github.com/tarassh/fairy-wallet/wiki/Voting)**
+* **[**Contact info**](https://github.com/tarassh/fairy-wallet/wiki/Contact-info)**
 
 
 
