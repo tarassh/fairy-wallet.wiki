@@ -9,7 +9,7 @@ EOS, unlike other cryptocurrencies, requires personal accounts. Accordingly, to 
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/createaccount/public-key-get.png)
 
-5. The “Get Public Key” window will appear. Press Verify to start a public key verification process. 
+5. The “**Get Public Key**” window will appear. Press **Verify** to start a public key verification process. 
 
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/createaccount/public-key-verify.png)
 
