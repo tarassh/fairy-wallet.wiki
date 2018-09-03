@@ -10,6 +10,4 @@
 
 4. Press a right hardware button on your device to sign the transaction.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/transfer/transfer-verify.gif)
-
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/transfer/transfer-success.png)
