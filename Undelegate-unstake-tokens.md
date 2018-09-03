@@ -11,7 +11,6 @@
 
 4. Press a right hardware button on your device to sign the transaction.
 
-![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/undelegate/undelegate-verify.gif)
 ![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/undelegate/undelegate-success.png)
 
 **NOTE: The process of UNDELEGATION of resources takes 3 days.**
