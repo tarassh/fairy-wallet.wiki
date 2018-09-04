@@ -1,3 +1,5 @@
+![](https://github.com/tarassh/fairy-wallet/blob/master/resources/wiki/new-connect.png)
+
 To connect to EOS Mainnet you can use one of the following endpoints:
 
 * https://eos.greymass.com - operated by [Greymass](https://greymass.com)
