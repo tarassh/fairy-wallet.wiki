@@ -10,3 +10,5 @@ To connect to EOS Mainnet you can use one of the following endpoints:
 * https://eosbp.atticlab.net - opeated by [AtticLab](https://atticlab.net)
 * https://eu.eosdac.io - operated by [eosDAC](https://eosdac.io)
 * https://api1.eosdublin.io - operated by [eosDublin](https://www.eosdublin.com)
+* https://node1.eosphere.io - operated by [EOSphere](https://www.eosphere.io)
+* https://node2.eosphere.io - operated by [EOSphere](https://www.eosphere.io)
