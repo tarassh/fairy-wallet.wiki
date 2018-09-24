@@ -1,9 +1,9 @@
 
 To download the latest release version of the application use one the following links:
 
-*   for [MacOS](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.1/FairyWallet-0.9.1.dmg)
-*   for [Windows](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.1/FairyWallet.Setup.0.9.1.exe)
-*   for [Linux](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.1/fairy-wallet_0.9.1_amd64.deb)
+*   for [MacOS](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.6/FairyWallet-0.9.6.dmg)
+*   for [Windows](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.6/FairyWallet.Setup.0.9.6.exe)
+*   for [Linux](https://github.com/tarassh/fairy-wallet/releases/download/v0.9.6/fairy-wallet_0.9.6_amd64.deb)
 
  Release notes: https://github.com/tarassh/fairy-wallet/releases
 
